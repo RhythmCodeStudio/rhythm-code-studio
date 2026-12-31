@@ -63,7 +63,8 @@ export const projects: Project[] = [
       "/images/projects/po-mia/desktop/sign-in.png",
       "/images/projects/po-mia/desktop/sign-up.png"
     ],
-    status: "in-development",
+    status: "live",
+    url: "pomiamusic.com",
     features: [
       "Responsive",
       "Accessible",
@@ -101,7 +102,7 @@ export const projects: Project[] = [
       "/images/projects/the-long-emergency/desktop/shows-future.png",
     ],
     status: "live",
-    url: "thelongemergency.net",
+    url: "thelongemergency.com",
     features: [
       "Responsive",
       "Accessible",
