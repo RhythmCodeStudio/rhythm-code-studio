@@ -8,8 +8,8 @@ export default function LogoHorizontalFull({
 }) {
   return (
     <Image
-      priority
       fetchPriority="high"
+      loading="eager"
       alt="Rhythm Code Studio logo"
       src="/images/logos/horizontal-full.png"
       width={1000}

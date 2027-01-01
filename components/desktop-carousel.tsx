@@ -33,7 +33,8 @@ export default function DesktopCarousel(props: PropType) {
           {slides.map((slide, index) => (
             <div className={styles.embla__slide} key={index}>
               <Image
-                priority
+                fetchPriority="high"
+                loading="eager"
                 src={slide}
                 alt={`Slide ${index + 1}`}
                 width={1920}

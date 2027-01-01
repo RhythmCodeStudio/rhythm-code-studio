@@ -18,7 +18,8 @@ export default async function NotFound() {
             width={796}
             height={816}
             alt="Rhythm Code Studio logo"
-            priority
+            fetchPriority="high"
+            loading="eager"
           />
         </div>
       </Link>

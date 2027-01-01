@@ -32,7 +32,8 @@ export default async function Page() {
         <div className="order-3 lg:order-1 row-span-4 flex justify-center lg:justify-end items-center lg:mx-10">
           <div className="w-68.5 h-auto md:w-82 lg:w-89 xl:w-102.5 flex justify-center items-center">
             <Image
-              priority
+              fetchPriority="high"
+              loading="eager"
               src="/images/kevin/kevin.png"
               alt="Rhythm Code Studio"
               width={547}
