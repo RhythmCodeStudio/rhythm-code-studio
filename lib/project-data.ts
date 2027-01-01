@@ -55,13 +55,15 @@ export const projects: Project[] = [
       "/images/projects/po-mia/mobile/videos.jpg",
     ],
     desktop_image: [
-      "/images/projects/po-mia/desktop/home.png",
-      "/images/projects/po-mia/desktop/music.png",
-      "/images/projects/po-mia/desktop/photos.png",
-      "/images/projects/po-mia/desktop/contact.png",
-      "/images/projects/po-mia/desktop/videos.png",
-      "/images/projects/po-mia/desktop/sign-in.png",
-      "/images/projects/po-mia/desktop/sign-up.png"
+      "/images/projects/po-mia/desktop/home.webp",
+      "/images/projects/po-mia/desktop/calendar.webp",
+      "/images/projects/po-mia/desktop/music.webp",
+      "/images/projects/po-mia/desktop/photos.webp",
+      "/images/projects/po-mia/desktop/videos.webp",
+      "/images/projects/po-mia/desktop/contact.webp",
+      
+      "/images/projects/po-mia/desktop/loader-footer.webp",
+      "/images/projects/po-mia/desktop/mailing-list-signup.webp"
     ],
     status: "live",
     url: "pomiamusic.com",
