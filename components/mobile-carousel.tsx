@@ -55,7 +55,8 @@ export default function MobileCarousel(props: PropType) {
                   />
                   ) : (
                   <Image
-                    priority
+                    fetchPriority="high"
+                    loading="eager"
                     src={slide}
                     alt={`Slide ${index + 1}`}
                     width={1080}

@@ -91,8 +91,9 @@ export default function MobileNav({ navListItems }: MobileMenuProps) {
                   width={128}
                   height={131}
                   alt="Rhythm Code Studio"
-                  priority
                   className={`${logoInvert}`}
+                  loading="eager"
+                  fetchPriority="high"
                 />
               </div>
             </Link>

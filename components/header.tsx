@@ -36,7 +36,8 @@ export default function Header() {
                 width={256}
                 height={138}
                 alt="Rhythm Code Studio - Custom web solutions to match your beat"
-                priority
+                fetchPriority="high"
+                loading="eager"
                 sizes="(max-width: 768px) 160px, (max-width: 1280px) 192px, (max-width: 1536px) 200px, 256px"
               />
             </Link>
